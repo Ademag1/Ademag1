@@ -61,8 +61,8 @@ Languages     → SPL (Splunk), Bash, PowerShell
 | Cybersecurity Bootcamp | 🔄 In Progress — July 2026 |
 
 ## 🌍 Languages
-- 🇫🇷 Français 
-- 🇬🇧 English 
+- Français 
+- English 
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ademag1-black?logo=github)](https://github.com/Ademag1)
 
